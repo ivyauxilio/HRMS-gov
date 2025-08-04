@@ -13,9 +13,12 @@ class LeaveTypesTableSeeder extends Seeder
      */
     public function run(): void
     {
+
+
         DB::table('leave_types')->insert([
-            ['name' => 'Vacation Leave', 'description' => 'Time off for rest or travel', 'default_days' => 15],
-            ['name' => 'Sick Leave', 'description' => 'Time off for illness', 'default_days' => 15],
+            ['name' => 'Mandatory Fored Leave', 'description' => 'Sec. 51, Rule XVI, Omnibus Rules Implementation E.O. No. 292', 'default_days' => 0],
+            ['name' => 'Maternity Leave', 'description' => 'R.A. No.11210/IRR issued by CSC,DOLE and SSS', 'default_days' => 0],
+            ['name' => 'Paternity Leave', 'description' => 'R.A. No.8187 / CSC MC No. 71,s. 1998, as amended', 'default_days' => 0],
         ]);
     }
 }
